@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
+  <title id="title">Yasmine Anwar</title>
+  <desc id="description">Full-stack development and Java systems integration. Casablanca, Morocco.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#121114"/>
+      <stop offset="1" stop-color="#201215"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#a62d39" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#a62d39" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0v23" fill="none" stroke="#ff726c" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="248" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h960v248H0z"/>
+    <ellipse cx="825" cy="125" rx="300" ry="218" fill="url(#glow)"/>
+    <path fill="url(#grid)" d="M666 0h294v248H666z"/>
+    <path d="M690 0H667v248h23M811 0v41m0 170v37" stroke="#78383f" fill="none"/>
+    <rect x="1" y="1" width="958" height="246" rx="17" fill="none" stroke="#503038" stroke-width="2"/>
+    <rect x="0" width="7" height="248" fill="#fa625e"/>
+    <circle cx="811" cy="126" r="81" fill="#201419" fill-opacity=".76" stroke="#6f363c"/>
+    <circle cx="811" cy="126" r="66" fill="none" stroke="#8b474c" stroke-dasharray="2 7"/>
+    <g fill="none" stroke="#ff7671" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path d="m792 111-19 15 19 15m38-30 19 15-19 15m-9-39-20 48"/>
+    </g>
+    <circle cx="811" cy="45" r="4" fill="#ff7671"/>
+    <circle cx="892" cy="126" r="4" fill="#ff7671"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="56" y="100" fill="#fcf6f4" font-size="71" font-weight="720" letter-spacing="-2.8">Yasmine Anwar</text>
+    <text x="58" y="150" fill="#ff7771" font-size="31" font-weight="650">Full-stack development</text>
+    <text x="59" y="192" fill="#d8bfc2" font-size="23">Java systems integration · Casablanca, Morocco</text>
+  </g>
+</svg>
